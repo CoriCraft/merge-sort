@@ -1,0 +1,12 @@
+# Hide editor, tool, and local environment folders at any depth.
+**/.*/
+
+# Java / Maven build outputs.
+/target/
+*.class
+
+# Generated benchmark artifacts.
+/benchmark_results.csv
+/benchmark_summary.csv
+/plots/*
+!/plots/.gitkeep
